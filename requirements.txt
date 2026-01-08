@@ -1,0 +1,25 @@
+# STT (Распознавание речи)
+faster-whisper==0.10.0
+vosk==0.3.45
+
+# LLM (Языковая модель)
+llama-cpp-python==0.3.0
+
+# TTS (Синтез речи)
+torch==2.2.0
+sounddevice==0.4.6
+soundfile==0.12.1
+pyttsx3==2.90
+
+# API/Веб-фреймворки
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+streamlit==1.29.0
+
+# Аудио обработка
+pyaudio==0.2.13
+numpy==1.24.3
+
+# Дополнительно
+requests==2.31.0
+python-multipart==0.0.6
